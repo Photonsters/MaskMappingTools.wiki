@@ -15,4 +15,10 @@ To measure the screen brightness as a function of position, we construct a grid 
 ![LDR2](https://user-images.githubusercontent.com/52144433/60999354-96745c80-a320-11e9-9202-ada9cce72bfc.jpg)
 ![UnoLDRMeter](https://user-images.githubusercontent.com/52144433/60999348-96745c80-a320-11e9-916a-c52e995ceb5e.jpg)
 
-* Download the 
+* Download the [Lightmapping Arduino Sketch](/Photonsters/MaskMappingTools/tree/master/light-meter-LDR-ArduinoSketch), and install it to your Uno using the [Arduino IDE](https://www.arduino.cc/en/main/software).
+
+* Download one of the binary [Lightmapping Grid Sketch](https://github.com/Photonsters/MaskMappingTools) for your platform (or get the source folder and the [Processing IDE](https://processing.org/download/).  With the Arduino project connected to your PC, start the Processing sketch.  If the Arduino is properly communicating with the app, you will see a grid of values that changes with light exposure to the LDR.
+
+
+
+* Download the .photon files [at Thingiverse](https://www.thingiverse.com/thing:3728374).  Plug your wired Uno board into your PC and run the print the all white one.
