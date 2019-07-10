@@ -21,7 +21,11 @@ To measure the screen brightness as a function of position, we construct a grid 
 
 ![ProcessingSketch](https://user-images.githubusercontent.com/52144433/60999355-96745c80-a320-11e9-9521-eefb5a15f340.png)
 
-* Download and print the .photon files [at Thingiverse](https://www.thingiverse.com/thing:3728374). Move the LDR sensor to each position of the grid, wait for the value to settle down (about 1.5 seconds) and then click the grid position in the light mapping tool that corresponds to the position you are currently measuring, to lock the value into the app.  Continue this until you have measured all the positions.  Once you are finished, save the table as a .csv file for further analysis in excel, or whatever.
+* Download and print the .photon files [at Thingiverse](https://www.thingiverse.com/thing:3728374). Move the LDR sensor to each position of the grid, wait for the value to settle down (about 1.5 seconds) and then click the grid position in the light mapping tool that corresponds to the position you are currently measuring, to lock the value into the app.  Continue this until you have measured all the positions and all positions are green in the app.
+
+![Grid](https://user-images.githubusercontent.com/52144433/60999352-96745c80-a320-11e9-821d-7464e10ec7d1.jpg)
+
+* Once you are finished, save the table as a .csv file for further analysis in excel, or whatever.
 
 ![ChartNoLCD-photon1](https://user-images.githubusercontent.com/52144433/60999350-96745c80-a320-11e9-8867-77bb79f6453e.png)
 ![ChartNoLCD-photon2](https://user-images.githubusercontent.com/52144433/61004487-ba896b00-a32b-11e9-8607-24fb0cd1496b.png)
