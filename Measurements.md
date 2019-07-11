@@ -25,8 +25,8 @@ To measure the screen brightness as a function of position, we construct a grid 
 
 ![Grid](https://user-images.githubusercontent.com/52144433/60999352-96745c80-a320-11e9-821d-7464e10ec7d1.jpg)
 
-* Once you are finished, save the table as a .csv file for further analysis in excel, or whatever.
+* Once you are finished, save the table as a .csv file for further analysis in excel, or other tools.  Here are some example measurements displayed as surface plots, from two different Photon printers:
 
-![ChartNoLCD-photon1](https://user-images.githubusercontent.com/52144433/60999350-96745c80-a320-11e9-8867-77bb79f6453e.png)
+![ChartNoLCD-photon1](https://user-images.githubusercontent.com/52144433/61019581-4a490c80-a360-11e9-8279-496c3368ccc5.png)
 ![ChartNoLCD-photon2](https://user-images.githubusercontent.com/52144433/61004487-ba896b00-a32b-11e9-8607-24fb0cd1496b.png)
 ![ChartLCD](https://user-images.githubusercontent.com/52144433/60999349-96745c80-a320-11e9-9ce8-884c09e6aa1e.png)
