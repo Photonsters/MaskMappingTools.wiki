@@ -2,6 +2,6 @@ Some LCD-based resin printers have uneven light distribution across the screen, 
 
 Leveling your LCD brightness could be done in a few steps:
 1. Divide your LCD into a grid and measure the brightness as accurately as possible at all points in the grid.
-2. Convert that grid of intensity data into a mask suitable for correcting uneven illumination
-3. Create and install the mask
-4. Re-measure the grid to see how well your correction works.
+2. Convert that grid of intensity data into a series of corrective values to fix uneven illumination
+3. Create and install a mask from those corrective values.
+4. Re-measure the grid to see how well the corrections work.
