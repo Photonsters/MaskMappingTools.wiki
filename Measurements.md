@@ -9,7 +9,7 @@ To measure the screen brightness as a function of position, we construct a grid 
 
 ![Arduino LDR Circuit](https://user-images.githubusercontent.com/11083514/60633244-a90f0300-9e01-11e9-833f-33e856c5bd23.png)
 
-* Install your LDR into the holder and wire everything up to your Uno.
+* Install your LDR into the holder.  Fix it in place with a drop of adhesive behind the sensor, and wire everything up to your Uno.
 
 ![LDR1](https://user-images.githubusercontent.com/52144433/60999353-96745c80-a320-11e9-9b0d-2c4c056b6b67.jpg)
 ![LDR2](https://user-images.githubusercontent.com/52144433/60999354-96745c80-a320-11e9-9202-ada9cce72bfc.jpg)
@@ -17,11 +17,11 @@ To measure the screen brightness as a function of position, we construct a grid 
 
 * Download the [Lightmapping Arduino Sketch](/Photonsters/MaskMappingTools/tree/master/light-meter-LDR-ArduinoSketch), and install it to your Uno using the [Arduino IDE](https://www.arduino.cc/en/main/software).
 
-* Download one of the binary [Lightmapping Grid Sketch](https://github.com/Photonsters/MaskMappingTools) for your platform (or get the source folder and the [Processing IDE](https://processing.org/download/).  With the Arduino project connected to your PC, start the Processing sketch.  If the Arduino is properly communicating with the app, you will see a grid of values that changes with light exposure to the LDR.
+* Download one of the binary [Lightmapping Grid Sketches](https://github.com/Photonsters/MaskMappingTools) for your platform (or get the source folder and the [Processing IDE](https://processing.org/download/)).  With the Arduino project connected to your PC, start the Processing sketch.  If the Arduino is properly communicating with the app through the Arduino serial interface, you will see a grid of values that changes with varying light exposure atthe LDR.
 
 ![ProcessingSketch](https://user-images.githubusercontent.com/52144433/60999355-96745c80-a320-11e9-9521-eefb5a15f340.png)
 
-* Download and print the .photon files [at Thingiverse](https://www.thingiverse.com/thing:3728374). Move the LDR sensor to each position of the grid, wait for the value to settle down (about 1.5 seconds) and then click the grid position in the light mapping tool that corresponds to the position you are currently measuring, to lock the value into the app.  Continue this until you have measured all the positions and all positions are green in the app.
+* Download and print the .photon files [at Thingiverse](https://www.thingiverse.com/thing:3728374). When the screen is illuminated, move the LDR sensor to each position of the grid, wait for the value to settle down (about 1.5 seconds) and then click the grid position in the light mapping tool that corresponds to the position your LDR is currently measuring, to lock the value into the app.  Continue this until you have measured all the positions, and have all cells showing green in the app.
 
 ![Grid](https://user-images.githubusercontent.com/52144433/60999352-96745c80-a320-11e9-821d-7464e10ec7d1.jpg)
 
