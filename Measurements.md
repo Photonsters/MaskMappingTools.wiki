@@ -1,4 +1,4 @@
-To measure the screen brightness as a function of position, we construct a grid that installs in place of the vat, dividing the screen into 66 10mm x 10mm sectors, and a holder for a light-dependent resistor (LDR) that fits into each grid position. This allows you to make an accurate map of your screen illumination that can hopefully later be converted into a mask. 
+To measure the screen brightness as a function of position, we construct a grid that installs in place of the vat, dividing the screen into 66 10mm x 10mm sectors, and a holder for a light-dependent resistor (LDR) that fits into each grid position. This allows you to make an accurate map of your screen illumination that can hopefully later be converted into a mask to level the brightness. 
 
 * Make the grid and LDR holder [at Thingiverse](https://www.thingiverse.com/thing:3728374).  Also included are two .photon files that illuminate the entire screen for 11x 30-second intervals, allowing you adequate time to make all the measurements. One is all-white (LCD off) and one is all-black (LCD fully on).
 
